@@ -51,3 +51,20 @@ body {
 #card button:active {
     background-color: lightgray;
 }
+
+#navbar
+{
+   text-align: center;
+   margin-bottom: 40px;
+   padding: 20px;
+   border-color: black;
+   background-color: burlywood;
+   border-style: solid;
+   
+
+}
+
+#navbar a{
+    text-decoration: none;
+     
+}
